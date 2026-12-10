@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AmbientDialogueVoices.cs" />
+    <Compile Include="FirstGreeting.cs" />
+    <Reference Include="MeitouClient" HintPath="$(GameDir)/MeitouClient.dll" Private="false" />
+    <Reference Include="Meitou.Simulation" HintPath="$(GameDir)/Meitou.Simulation.dll" Private="false" />
+    <Reference Include="Meitou.Core" HintPath="$(GameDir)/Meitou.Core.dll" Private="false" />
+    <Reference Include="Meitou.Data" HintPath="$(GameDir)/Meitou.Data.dll" Private="false" />
+  </ItemGroup>
+</Project>

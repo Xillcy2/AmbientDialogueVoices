@@ -1,0 +1,258 @@
+[
+  {
+    "id": "good-day",
+    "text": "Good day!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/good-day.wav",
+        "voice": "ljspeech",
+        "seconds": 0.7082
+      },
+      {
+        "file": "voices/norman/good-day.wav",
+        "voice": "norman",
+        "seconds": 0.7198
+      }
+    ]
+  },
+  {
+    "id": "thank-you",
+    "text": "Thank you.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/thank-you.wav",
+        "voice": "ljspeech",
+        "seconds": 0.685
+      },
+      {
+        "file": "voices/norman/thank-you.wav",
+        "voice": "norman",
+        "seconds": 0.952
+      }
+    ]
+  },
+  {
+    "id": "nice-breeze",
+    "text": "What a nice breeze.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/nice-breeze.wav",
+        "voice": "ljspeech",
+        "seconds": 1.4745
+      },
+      {
+        "file": "voices/norman/nice-breeze.wav",
+        "voice": "norman",
+        "seconds": 1.2539
+      }
+    ]
+  },
+  {
+    "id": "wind-feels-nice",
+    "text": "The wind feels nice.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/wind-feels-nice.wav",
+        "voice": "ljspeech",
+        "seconds": 1.5441
+      },
+      {
+        "file": "voices/norman/wind-feels-nice.wav",
+        "voice": "norman",
+        "seconds": 1.2307
+      }
+    ]
+  },
+  {
+    "id": "now-i-can-relax",
+    "text": "Ahh... Now I can relax.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/now-i-can-relax.wav",
+        "voice": "ljspeech",
+        "seconds": 1.5093
+      },
+      {
+        "file": "voices/norman/now-i-can-relax.wav",
+        "voice": "norman",
+        "seconds": 1.3468
+      }
+    ]
+  },
+  {
+    "id": "welcome-browse",
+    "text": "Welcome! Have a browse!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/welcome-browse.wav",
+        "voice": "ljspeech",
+        "seconds": 1.6022
+      },
+      {
+        "file": "voices/norman/welcome-browse.wav",
+        "voice": "norman",
+        "seconds": 2.1595
+      }
+    ]
+  },
+  {
+    "id": "caravans-back",
+    "text": "Are the caravans back yet?",
+    "clips": [
+      {
+        "file": "voices/ljspeech/caravans-back.wav",
+        "voice": "ljspeech",
+        "seconds": 1.9156
+      },
+      {
+        "file": "voices/norman/caravans-back.wav",
+        "voice": "norman",
+        "seconds": 1.8112
+      }
+    ]
+  },
+  {
+    "id": "i-made-it",
+    "text": "I made it!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/i-made-it.wav",
+        "voice": "ljspeech",
+        "seconds": 0.7779
+      },
+      {
+        "file": "voices/norman/i-made-it.wav",
+        "voice": "norman",
+        "seconds": 1.6138
+      }
+    ]
+  },
+  {
+    "id": "safety-of-the-walls",
+    "text": "Ahh, the safety of the walls!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/safety-of-the-walls.wav",
+        "voice": "ljspeech",
+        "seconds": 1.9621
+      },
+      {
+        "file": "voices/norman/safety-of-the-walls.wav",
+        "voice": "norman",
+        "seconds": 2.1246
+      }
+    ]
+  },
+  {
+    "id": "people-these-days",
+    "text": "People these days...",
+    "clips": [
+      {
+        "file": "voices/ljspeech/people-these-days.wav",
+        "voice": "ljspeech",
+        "seconds": 1.3468
+      },
+      {
+        "file": "voices/norman/people-these-days.wav",
+        "voice": "norman",
+        "seconds": 1.1378
+      }
+    ]
+  },
+  {
+    "id": "take-a-look",
+    "text": "Take a look around, customer!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/take-a-look.wav",
+        "voice": "ljspeech",
+        "seconds": 1.7995
+      },
+      {
+        "file": "voices/norman/take-a-look.wav",
+        "voice": "norman",
+        "seconds": 2.4265
+      }
+    ]
+  },
+  {
+    "id": "careful",
+    "text": "Careful!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/careful.wav",
+        "voice": "ljspeech",
+        "seconds": 0.6385
+      },
+      {
+        "file": "voices/norman/careful.wav",
+        "voice": "norman",
+        "seconds": 0.7779
+      }
+    ]
+  },
+  {
+    "id": "leave-me-alone",
+    "text": "Leave me alone.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/leave-me-alone.wav",
+        "voice": "ljspeech",
+        "seconds": 1.1726
+      },
+      {
+        "file": "voices/norman/leave-me-alone.wav",
+        "voice": "norman",
+        "seconds": 1.0333
+      }
+    ]
+  },
+  {
+    "id": "over-here",
+    "text": "Yeah, you! Over here.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/over-here.wav",
+        "voice": "ljspeech",
+        "seconds": 1.5325
+      },
+      {
+        "file": "voices/norman/over-here.wav",
+        "voice": "norman",
+        "seconds": 1.7647
+      }
+    ]
+  },
+  {
+    "id": "newcomer",
+    "text": "Hey you, newcomer!",
+    "clips": [
+      {
+        "file": "voices/ljspeech/newcomer.wav",
+        "voice": "ljspeech",
+        "seconds": 0.9868
+      },
+      {
+        "file": "voices/norman/newcomer.wav",
+        "voice": "norman",
+        "seconds": 1.8576
+      }
+    ]
+  },
+  {
+    "id": "wrap-that",
+    "text": "I'll wrap that for you.",
+    "clips": [
+      {
+        "file": "voices/ljspeech/wrap-that.wav",
+        "voice": "ljspeech",
+        "seconds": 1.5673
+      },
+      {
+        "file": "voices/norman/wrap-that.wav",
+        "voice": "norman",
+        "seconds": 1.3584
+      }
+    ]
+  }
+]
